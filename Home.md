@@ -24,14 +24,16 @@ language Julia.
 
 ## Time and date
 
-We meet twice a week at the Perimeter Institute in the **Space Room**.
+We meet twice a week at the Perimeter Institute in the **Space Room**. See the schedule below for exceptions.
 
 Wed: 13:00 - 14:00
 Fri: 13:00 - 15:00
 
 ## Homework and projects
 
-If you take this course for credit, then you need to attend all four modules, and need to hand in and briefly present a mini-project for each module. Details of the format will be described in the first module of the course, and will include producing an open source package for each project. Teamwork is allowed and encouraged; please contact me in advanced to have me sign off on your team if applicable.
+This course is PHYS 776 at the University of Waterloo. Please contact me if you want to take this course for credit, as you will need my permission to enrol.
+
+If you take this course for credit, then you need to attend all four modules, and need to hand in and briefly present a mini-project for each module. Details of the format will be described in the first module of the course, and will include producing an open source package for each project. Teamwork (in small teams) is allowed and encouraged; please contact me in advanced to have me sign off on your team project if applicable.
 
 ## Schedule:
 
