@@ -1,0 +1,72 @@
+Welcome to the wiki for my 2018 course on Computational Physics.
+
+# Computational Physics
+
+This is an introductory course on scientific computing and
+computational physics. The course consists of several loosely
+connected modules from different fields of physics. It is aimed at
+graduate students with little previous training in scientific
+computing.
+
+Each module will be co-taught by an expert in the respective field and
+will be three weeks in length. Each module will consist of introducing
+an exciting physics problem, presenting a suitable modern numerical
+method, and lab sessions in which the participants solve the problem.
+Team work is encouraged. The course is based on the programming
+language Julia.
+
+## Modules
+
+1. Introduction to the Julia language (computational science – Erik Schnetter)
+2. Partial differential equations (numerical relativity – Luis Lehner)
+3. Monte Carlo sampling (astronomy – Dusting Lang)
+4. Exact diagonalization (ground state of spin chains – Guifre Vidal)
+
+## Time and date
+
+We meet twice a week at the Perimeter Institute in the **Space Room**.
+
+Wed: 13:00 - 14:00
+Fri: 13:00 - 15:00
+
+## Homework and projects
+
+If you take this course for credit, then you need to attend all four modules, and need to hand in and briefly present a mini-project for each module. Details of the format will be described in the first module of the course, and will include producing an open source package for each project. Teamwork is allowed and encouraged; please contact me in advanced to have me sign off on your team if applicable.
+
+## Schedule:
+
+1. Introduction to the Julia language (computational science – Erik Schnetter)
+
+- Sep 12 (Wed): Lecture: Introduction to Julia 
+- Sep 14 (Fri): Lab: Installing Julia on your laptop; first steps in Julia
+- Sep 19 (Wed): Lecture: Advanced Julia
+- Sep 21 (Fri): Lab: Workflow management: Julia packages, regression tests, Git, Github, Travis
+- Sep 26 (Wed): Lecture: Introducing some interesting Julia packages
+- Sep 28 (Fri): Lab: Visualisation and plotting with Julia; student project presentations.
+
+2. Partial differential equations (numerical relativity – Luis Lehner)
+
+- Oct  3 (Wed)
+- Oct  5 (Fri)
+- Oct 10 (Wed)   [no lecture: mid-term study break]
+- Oct 12 (Fri)   [room change: Time Room]
+- Oct 17 (Wed)
+- Oct 19 (Fri)
+
+3. Monte Carlo sampling (astronomy – Dusting Lang)
+
+- Oct 24 (Wed)
+- Oct 26 (Fri)
+- Oct 31 (Wed)
+- Nov  2 (Fri)
+- Nov  7 (Wed)
+- Nov  9 (Fri)
+
+4. Exact diagonalization (ground state of spin chains – Guifre Vidal)
+
+- Nov 14 (Wed)
+- Nov 16 (Fri)
+- Nov 21 (Wed)
+- Nov 23 (Fri)
+- Nov 28 (Wed)
+- Nov 30 (Fri)
