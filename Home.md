@@ -44,7 +44,7 @@ If you take this course for credit, then you need to attend all four modules, an
 - Sep 19 (Wed): Lecture: Advanced Julia
 - Sep 21 (Fri): Lab: Workflow management: Julia packages, regression tests, Git, Github, Travis
 - Sep 26 (Wed): Lecture: Introducing some interesting Julia packages
-- Sep 28 (Fri): Lab: Visualisation and plotting with Julia; student project presentations.
+- Sep 28 (Fri): Lab: Data management, visualization, and plotting with Julia.
 
 2. Partial differential equations (numerical relativity – Luis Lehner)
 
