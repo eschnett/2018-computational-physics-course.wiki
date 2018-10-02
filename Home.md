@@ -18,8 +18,8 @@ language Julia.
 ## Modules
 
 1. Introduction to the Julia language (computational science – Erik Schnetter)
-2. Partial differential equations (numerical relativity – Luis Lehner)
-3. Monte Carlo sampling (astronomy – Dusting Lang)
+2. Monte Carlo sampling (astronomy – Dusting Lang)
+3. Partial differential equations (numerical relativity – Luis Lehner)
 4. Exact diagonalization (ground state of spin chains – Guifre Vidal)
 
 ## Time and date
@@ -46,16 +46,18 @@ If you take this course for credit, then you need to attend all four modules, an
 - Sep 26 (Wed): Lecture: Introducing some interesting Julia packages
 - Sep 28 (Fri): Lab: Data management, visualization, and plotting with Julia.
 
-2. Partial differential equations (numerical relativity – Luis Lehner)
+2. Monte Carlo sampling (astronomy – Dusting Lang)
 
-- Oct  3 (Wed)
-- Oct  5 (Fri)
+- Oct  3 (Wed): Lecture: Statistics intro: fitting a model to Gaussian data
+- Oct  5 (Fri): Lab: Fitting a line
 - Oct 10 (Wed)   [no lecture: mid-term study break]
-- Oct 12 (Fri)   [room change: Time Room]
-- Oct 17 (Wed)
-- Oct 19 (Fri)
+- Oct 12 (Fri)   [room change: Time Room]: Lecture+Lab: Handling outliers with foreground/background models
+- Oct 17 (Wed): Lecture: Markov Chain Monte Carlo (MCMC)
+- Oct 19 (Fri): Lab: MCMC: (possible content: Discovering Dark Energy & Winning the Nobel Prize)
 
-3. Monte Carlo sampling (astronomy – Dusting Lang)
+Useful materials: https://arxiv.org/abs/1008.4686 and https://arxiv.org/abs/1205.4446
+
+3. Partial differential equations (numerical relativity – Luis Lehner)
 
 - Oct 24 (Wed)
 - Oct 26 (Fri)
