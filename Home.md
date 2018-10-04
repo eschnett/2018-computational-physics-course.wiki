@@ -48,7 +48,7 @@ If you take this course for credit, then you need to attend all four modules, an
 
 2. Monte Carlo sampling (astronomy – Dustin Lang)
 
-- Oct  3 (Wed): Lecture: Statistics intro: fitting a model to Gaussian data
+- Oct  3 (Wed): Lecture: Statistics intro: fitting a model to Gaussian data  [[notes]](https://github.com/eschnett/2018-computational-physics-course/blob/master/data-analysis-module/notes-lecture1.pdf)
 - Oct  5 (Fri): Lab: Fitting a line
 - Oct 10 (Wed)   [no lecture: mid-term study break]
 - Oct 12 (Fri)   [room change: Time Room]: Lecture+Lab: Handling outliers with foreground/background models
