@@ -51,7 +51,7 @@ If you take this course for credit, then you need to attend all four modules, an
 - Oct  3 (Wed): Lecture: Statistics intro: fitting a model to Gaussian data  [[notes]](https://github.com/eschnett/2018-computational-physics-course/blob/master/data-analysis-module/notes-lecture1.pdf)
 - Oct  5 (Fri): Lab: Fitting a line [[notes]](https://github.com/eschnett/2018-computational-physics-course/blob/master/data-analysis-module/notes-lab1.pdf) [notebooks: [pre-cooked](https://github.com/eschnett/2018-computational-physics-course/blob/master/data-analysis-module/lab1.ipynb) [live](https://github.com/eschnett/2018-computational-physics-course/blob/master/data-analysis-module/lab1-live.ipynb)]
 - Oct 10 (Wed)   [no lecture: mid-term study break]
-- Oct 12 (Fri)   [room change: Time Room]: Lecture+Lab: Handling outliers with foreground/background models; using Julia's optimizer [[notes]](https://github.com/eschnett/2018-computational-physics-course/blob/master/data-analysis-module/notes-lab2.pdf) [[notebook: (https://github.com/eschnett/2018-computational-physics-course/blob/master/data-analysis-module/lab2-scaffold.ipynb)]]
+- Oct 12 (Fri)   [room change: Time Room]: Lecture+Lab: Handling outliers with foreground/background models; using Julia's optimizer [[notes]](https://github.com/eschnett/2018-computational-physics-course/blob/master/data-analysis-module/notes-lab2.pdf) [[notebook]](https://github.com/eschnett/2018-computational-physics-course/blob/master/data-analysis-module/lab2-scaffold.ipynb)
 - Oct 17 (Wed): Lecture: Markov Chain Monte Carlo (MCMC)
 - Oct 19 (Fri): Lab: MCMC: (possible content: Discovering Dark Energy & Winning the Nobel Prize)
 
