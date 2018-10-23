@@ -59,8 +59,8 @@ Useful materials: https://arxiv.org/abs/1008.4686 and https://arxiv.org/abs/1205
 
 3. Partial differential equations (numerical relativity – Luis Lehner)
 
-- Oct 24 (Wed)
-- Oct 26 (Fri)
+- Oct 24 (Wed). Introd to PDEs & discretization (Hyperbolic case)
+- Oct 26 (Fri). More on hyperbolic eqns, boundary conditions and examples
 - Oct 31 (Wed)
 - Nov  2 (Fri)
 - Nov  7 (Wed)
