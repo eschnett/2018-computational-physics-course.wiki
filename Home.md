@@ -63,7 +63,7 @@ Useful materials: https://arxiv.org/abs/1008.4686 and https://arxiv.org/abs/1205
 - Oct 26 (Fri). More on hyperbolic eqns, boundary conditions and examples
 - Oct 31 (Wed)
 - Nov  2 (Fri)
-- Nov  7 (Wed)
+- Nov  7 (Wed). [[notes]](https://github.com/eschnett/2018-computational-physics-course/blob/master/pde-solving-module/FiniteDifferencing.ipynb)
 - Nov  9 (Fri)
 
 4. Exact diagonalization (ground state of spin chains – Guifre Vidal)
