@@ -69,7 +69,7 @@ Useful materials: https://arxiv.org/abs/1008.4686 and https://arxiv.org/abs/1205
 4. Exact diagonalization (ground state of spin chains – Guifre Vidal)
 
 - Nov 14 (Wed): Linear algebra and Ising model [[notebook]](https://github.com/eschnett/2018-computational-physics-course/blob/master/exact-diagonalization-module/2018-computational-physics-course-ExactDiag1.ipynb)
-- Nov 16 (Fri): Ground state with exact diagonalization
+- Nov 16 (Fri): Ground state with exact diagonalization [[notebook template]](https://github.com/eschnett/2018-computational-physics-course/blob/master/exact-diagonalization-module/2018-computational-physics-course-ExactDiag2-empty.ipynb)
 - Nov 21 (Wed): Entanglement entropy and quantum criticality
 - Nov 23 (Fri): Low energy spectrum and quantum criticality
 - Nov 28 (Wed): From N to 2N with Lanczos
