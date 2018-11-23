@@ -70,7 +70,7 @@ Useful materials: https://arxiv.org/abs/1008.4686 and https://arxiv.org/abs/1205
 
 - Nov 14 (Wed): Linear algebra and Ising model [[notebook]](https://github.com/eschnett/2018-computational-physics-course/blob/master/exact-diagonalization-module/2018-computational-physics-course-ExactDiag1.ipynb)
 - Nov 16 (Fri): Ground state with exact diagonalization [[notebook template]](https://github.com/eschnett/2018-computational-physics-course/blob/master/exact-diagonalization-module/2018-computational-physics-course-ExactDiag2-empty.ipynb) [[complete notebook]](https://github.com/eschnett/2018-computational-physics-course/blob/master/exact-diagonalization-module/2018-computational-physics-course-ExactDiag2-complete.ipynb)
-- Nov 21 (Wed): Entanglement entropy and quantum criticality [[notebook template]](https://github.com/eschnett/2018-computational-physics-course/blob/master/exact-diagonalization-module/2018-comp-phys-ExactDiag3-empty.ipynb)
-- Nov 23 (Fri): Low energy spectrum and quantum criticality
-- Nov 28 (Wed): From N to 2N with Lanczos
-- Nov 30 (Fri): From N to 3N with sparse multiplication
+- Nov 21 (Wed): Low energy spectrum and quantum criticality [[notebook template]](https://github.com/eschnett/2018-computational-physics-course/blob/master/exact-diagonalization-module/2018-comp-phys-ExactDiag3-empty.ipynb) [[complete notebook]](https://github.com/eschnett/2018-computational-physics-course/blob/master/exact-diagonalization-module/2018-comp-phys-ExactDiag3-complete.ipynb)
+- Nov 23 (Fri): Quantum entanglement [[notebook template]](https://github.com/eschnett/2018-computational-physics-course/blob/master/exact-diagonalization-module/2018-comp-phys-ExactDiag4-empty.ipynb)
+- Nov 28 (Wed): From N to 3N spins with sparse multiplication
+- Nov 30 (Fri): Beyond exact diagonalization: tensor networks
